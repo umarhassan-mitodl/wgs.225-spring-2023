@@ -1,0 +1,63 @@
+{
+  "term": "Spring",
+  "year": "2023",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "History",
+      "History of Science and Technology"
+    ],
+    [
+      "Social Science",
+      "Anthropology"
+    ],
+    [
+      "Society",
+      "African American Studies"
+    ],
+    [
+      "Society",
+      "Gender Studies"
+    ],
+    [
+      "Society",
+      "Women's Studies"
+    ]
+  ],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [
+      "3a3f095a-82f8-4e17-8bde-a9ef2bfc22e5",
+      "1619043a-517d-06ae-7e56-41fab57835ca"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "ce20b133-d588-4ca3-a9d6-f1d0bb533f42",
+    "website": "wgs225-since-and-race-sex-and-gender"
+  },
+  "course_title": "Science of Race, Sex, and Gender",
+  "hide_download": true,
+  "course_description": "This course examines the role of science and medicine in the origins and evolution of concepts of race, sex, and gender from the 17th century to the present. We analyze biological, medical, and anthropological studies and how they intersect with historical, social, political, and cultural ideas about racial, sexual, and gender differences. The course follows lecture/discussion format.",
+  "department_numbers": [
+    "WGS",
+    "21A",
+    "STS"
+  ],
+  "extra_course_numbers": "STS.046J, 21A.242J",
+  "primary_course_number": "WGS.225J",
+  "course_image_thumbnail": {
+    "content": "2740fa65-2092-4880-9baa-2379657b8e47",
+    "website": "wgs225-since-and-race-sex-and-gender"
+  },
+  "hide_download_original": false,
+  "learning_resource_types": [
+    "Readings"
+  ],
+  "site_uid": "5860eeef-6c9d-4a9a-bf9a-b27da99ae748",
+  "site_short_id": "wgs.225-spring-2023",
+  "site_url_path": "courses/wgs-225-science-and-race-sex-and-gender-spring-2023"
+}
